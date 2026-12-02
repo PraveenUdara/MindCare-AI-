@@ -1,50 +1,111 @@
-# Welcome to your Expo app 👋
+# Oral Cancer Care AI - Next.js Web Application
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A web-based meditation and mindfulness application for oral cancer patients and caregivers, powered by AI-driven personalized recommendations.
 
-## Get started
+## 🚀 Tech Stack
 
-1. Install dependencies
+**Frontend:**
+- Next.js 15 (React 19)
+- TypeScript
+- Tailwind CSS
+- Lucide Icons
 
-   ```bash
-   npm install
-   ```
+**Backend:**
+- FastAPI (Python)
+- scikit-learn (ML recommendations)
 
-2. Start the app
+## 📦 Installation
 
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+1. **Install dependencies:**
 ```bash
-npm run reset-project
+npm install
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+2. **Set up environment variables:**
+Create a `.env.local` file (already created):
+```
+NEXT_PUBLIC_API_BASE_URL=http://127.0.0.1:8000
+```
 
-## Learn more
+3. **Start the backend:**
+```bash
+cd backend
+python -m uvicorn main:app --reload
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+4. **Start the Next.js development server:**
+```bash
+npm run dev
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+5. **Open your browser:**
+Navigate to [http://localhost:3000](http://localhost:3000)
 
-## Join the community
+## 🎯 Features
 
-Join our community of developers creating universal apps.
+- **Splash Screen** - Beautiful animated intro
+- **Welcome Flow** - Gentle onboarding experience
+- **Preferences Selection** - Age group, purpose, and interaction style
+- **ML-Powered Recommendations** - Backend AI suggests optimal meditation settings
+- **Environments** - Forest, Beach, Rain, Night Sky
+- **Meditation Session** - Guided breathing with timer
+- **Completion Tracking** - Session summary and motivational messages
+- **Journey History** - Track completed sessions
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 📁 Project Structure
+
+```
+MeditationApp/
+├── app/                    # Next.js app directory (pages)
+│   ├── splash/            # Splash screen
+│   ├── welcome/           # Welcome page
+│   ├── home/              # Home dashboard
+│   ├── preferences/       # User preference selection
+│   ├── environments/      # Environment recommendations
+│   ├── meditation/        # Meditation session
+│   ├── completion/        # Session completion
+│   └── finished-journey/  # Journey history
+├── components/            # Reusable UI components
+│   ├── Button.tsx
+│   ├── Card.tsx
+│   └── NavigationBar.tsx
+├── lib/                   # Utilities and configs
+│   ├── api.ts            # API client
+│   ├── config.ts         # App configuration
+│   └── storage.ts        # Local storage helpers
+├── backend/               # FastAPI backend (unchanged)
+│   ├── main.py
+│   └── requirements.txt
+└── public/                # Static assets
+
+```
+
+## 🎨 Design Theme
+
+**Color Palette:**
+- Primary Brand: `#5BB9A6` (Therapeutic Teal)
+- Background: `#F7FFFD` (Calm Mint)
+- Accent: `#A7E3D4` (Light Mint)
+- Text: `#2D3A3A` (Deep Text)
+
+## 🔧 Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm start` - Start production server
+- `npm run lint` - Run ESLint
+
+## 🌐 API Integration
+
+The frontend connects to the FastAPI backend at `http://127.0.0.1:8000` for ML-powered meditation recommendations based on user preferences.
+
+## 📱 Browser Support
+
+- Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+
+## 📄 License
+
+Private - Oral Cancer Care AI Project

@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-text;
+  }
+}
+
+@layer utilities {
+  .card-shadow {
+    box-shadow: 0 12px 24px rgba(91, 185, 166, 0.1);
+  }
+  
+  .card-shadow-sm {
+    box-shadow: 0 4px 12px rgba(91, 185, 166, 0.08);
+  }
+}
