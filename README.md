@@ -1,4 +1,4 @@
-# Oral Cancer Care AI - Next.js Web Application
+# Mind Care AI - Next.js Web Application
 
 A web-based meditation and mindfulness application for oral cancer patients and caregivers, powered by AI-driven personalized recommendations.
 
@@ -106,6 +106,4 @@ The frontend connects to the FastAPI backend at `http://127.0.0.1:8000` for ML-p
 - Safari (latest)
 - Edge (latest)
 
-## 📄 License
 
-Private - Oral Cancer Care AI Project
