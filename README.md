@@ -1,6 +1,6 @@
 # Mind Care AI - Next.js Web Application
 
-A web-based meditation and mindfulness application for oral cancer patients and caregivers, powered by AI-driven personalized recommendations.
+A web-based meditation and mindfulness application for patients and caregivers, powered by AI-driven personalized recommendations. Also use unity engine for envirment
 
 ## 🚀 Tech Stack
 
@@ -8,11 +8,11 @@ A web-based meditation and mindfulness application for oral cancer patients and 
 - Next.js 15 (React 19)
 - TypeScript
 - Tailwind CSS
-- Lucide Icons
 
 **Backend:**
 - FastAPI (Python)
 - scikit-learn (ML recommendations)
+- Unity engine
 
 ## 📦 Installation
 
