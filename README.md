@@ -106,4 +106,7 @@ The frontend connects to the FastAPI backend at `http://127.0.0.1:8000` for ML-p
 - Safari (latest)
 - Edge (latest)
 
+<img width="1600" height="684" alt="WhatsApp Image 2026-12-01 at 11 29 06 PM" src="https://github.com/user-attachments/assets/3a4c1d56-bb48-4a6b-bdcf-2b328b8a0539" />
+
+<img width="1600" height="730" alt="WhatsApp Image 2026-12-01 at 11 29 01 PM" src="https://github.com/user-attachments/assets/223cf8ab-4eb0-4de4-8294-ca73807463fb" />
 
